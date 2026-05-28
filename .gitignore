@@ -1,0 +1,16 @@
+# Local backups created by Claude session work
+*.bak
+*.pre-*.bak
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python bytecode (in case any tooling lands here)
+__pycache__/
+*.pyc
+
+# Local-only helper marker (mirrors Detroit Sports project pattern)
+.git-approved

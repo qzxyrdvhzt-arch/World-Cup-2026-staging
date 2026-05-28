@@ -1,0 +1,1914 @@
+{
+  "generated_at": "2026-05-27T20:33:40.262116+00:00",
+  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard",
+  "window": {
+    "start": "2026-05-25",
+    "end": "2026-06-26"
+  },
+  "tournament_status": "pre",
+  "match_count": 66,
+  "matches": [
+    {
+      "id": "760415",
+      "date": "2026-06-11",
+      "kickoff_utc": "2026-06-11T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Mexico",
+        "abbreviation": "MEX",
+        "flag": "🇲🇽",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "South Africa",
+        "abbreviation": "RSA",
+        "flag": "🇿🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Banorte",
+      "city": "Mexico City"
+    },
+    {
+      "id": "760414",
+      "date": "2026-06-12",
+      "kickoff_utc": "2026-06-12T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Korea Republic",
+        "abbreviation": "KOR",
+        "flag": "🇰🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Czechia",
+        "abbreviation": "CZE",
+        "flag": "🇨🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara"
+    },
+    {
+      "id": "760416",
+      "date": "2026-06-12",
+      "kickoff_utc": "2026-06-12T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Canada",
+        "abbreviation": "CAN",
+        "flag": "🇨🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Bosnia and Herzegovina",
+        "abbreviation": "BIH",
+        "flag": "🇧🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760417",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "United States",
+        "abbreviation": "USA",
+        "flag": "🇺🇸",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Paraguay",
+        "abbreviation": "PAR",
+        "flag": "🇵🇾",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760420",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Qatar",
+        "abbreviation": "QAT",
+        "flag": "🇶🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Switzerland",
+        "abbreviation": "SUI",
+        "flag": "🇨🇭",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760419",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Brazil",
+        "abbreviation": "BRA",
+        "flag": "🇧🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Morocco",
+        "abbreviation": "MAR",
+        "flag": "🇲🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford, New Jersey"
+    },
+    {
+      "id": "760418",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Haiti",
+        "abbreviation": "HAI",
+        "flag": "🇭🇹",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Scotland",
+        "abbreviation": "SCO",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760421",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T04:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Australia",
+        "abbreviation": "AUS",
+        "flag": "🇦🇺",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Turkey",
+        "abbreviation": "TUR",
+        "flag": "🇹🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    },
+    {
+      "id": "760422",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Germany",
+        "abbreviation": "GER",
+        "flag": "🇩🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Curaçao",
+        "abbreviation": "CUW",
+        "flag": "🇨🇼",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    },
+    {
+      "id": "760425",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Netherlands",
+        "abbreviation": "NED",
+        "flag": "🇳🇱",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Japan",
+        "abbreviation": "JPN",
+        "flag": "🇯🇵",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington, Texas"
+    },
+    {
+      "id": "760423",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T23:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Ivory Coast",
+        "abbreviation": "CIV",
+        "flag": "🇨🇮",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Ecuador",
+        "abbreviation": "ECU",
+        "flag": "🇪🇨",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia, Pennsylvania"
+    },
+    {
+      "id": "760424",
+      "date": "2026-06-15",
+      "kickoff_utc": "2026-06-15T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Sweden",
+        "abbreviation": "SWE",
+        "flag": "🇸🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Tunisia",
+        "abbreviation": "TUN",
+        "flag": "🇹🇳",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio BBVA",
+      "city": "Guadalupe"
+    },
+    {
+      "id": "760428",
+      "date": "2026-06-15",
+      "kickoff_utc": "2026-06-15T16:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Spain",
+        "abbreviation": "ESP",
+        "flag": "🇪🇸",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Cape Verde",
+        "abbreviation": "CPV",
+        "flag": "🇨🇻",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta, Georgia"
+    },
+    {
+      "id": "760426",
+      "date": "2026-06-15",
+      "kickoff_utc": "2026-06-15T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Belgium",
+        "abbreviation": "BEL",
+        "flag": "🇧🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Egypt",
+        "abbreviation": "EGY",
+        "flag": "🇪🇬",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle, Washington"
+    },
+    {
+      "id": "760429",
+      "date": "2026-06-15",
+      "kickoff_utc": "2026-06-15T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Saudi Arabia",
+        "abbreviation": "KSA",
+        "flag": "🇸🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Uruguay",
+        "abbreviation": "URU",
+        "flag": "🇺🇾",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens, Florida"
+    },
+    {
+      "id": "760427",
+      "date": "2026-06-16",
+      "kickoff_utc": "2026-06-16T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Iran",
+        "abbreviation": "IRN",
+        "flag": "🇮🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "New Zealand",
+        "abbreviation": "NZL",
+        "flag": "🇳🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760432",
+      "date": "2026-06-16",
+      "kickoff_utc": "2026-06-16T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "France",
+        "abbreviation": "FRA",
+        "flag": "🇫🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Senegal",
+        "abbreviation": "SEN",
+        "flag": "🇸🇳",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford, New Jersey"
+    },
+    {
+      "id": "760430",
+      "date": "2026-06-16",
+      "kickoff_utc": "2026-06-16T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Iraq",
+        "abbreviation": "IRQ",
+        "flag": "🇮🇶",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Norway",
+        "abbreviation": "NOR",
+        "flag": "🇳🇴",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760433",
+      "date": "2026-06-17",
+      "kickoff_utc": "2026-06-17T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Argentina",
+        "abbreviation": "ARG",
+        "flag": "🇦🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Algeria",
+        "abbreviation": "ALG",
+        "flag": "🇩🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "GEHA Field at Arrowhead Stadium",
+      "city": "Kansas City, Missouri"
+    },
+    {
+      "id": "760431",
+      "date": "2026-06-17",
+      "kickoff_utc": "2026-06-17T04:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Austria",
+        "abbreviation": "AUT",
+        "flag": "🇦🇹",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Jordan",
+        "abbreviation": "JOR",
+        "flag": "🇯🇴",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760435",
+      "date": "2026-06-17",
+      "kickoff_utc": "2026-06-17T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Portugal",
+        "abbreviation": "POR",
+        "flag": "🇵🇹",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "DR Congo",
+        "abbreviation": "COD",
+        "flag": "🇨🇩",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    },
+    {
+      "id": "760437",
+      "date": "2026-06-17",
+      "kickoff_utc": "2026-06-17T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "England",
+        "abbreviation": "ENG",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Croatia",
+        "abbreviation": "CRO",
+        "flag": "🇭🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington, Texas"
+    },
+    {
+      "id": "760434",
+      "date": "2026-06-17",
+      "kickoff_utc": "2026-06-17T23:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Ghana",
+        "abbreviation": "GHA",
+        "flag": "🇬🇭",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Panama",
+        "abbreviation": "PAN",
+        "flag": "🇵🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760436",
+      "date": "2026-06-18",
+      "kickoff_utc": "2026-06-18T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Uzbekistan",
+        "abbreviation": "UZB",
+        "flag": "🇺🇿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Colombia",
+        "abbreviation": "COL",
+        "flag": "🇨🇴",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Banorte",
+      "city": "Mexico City"
+    },
+    {
+      "id": "760438",
+      "date": "2026-06-18",
+      "kickoff_utc": "2026-06-18T16:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Czechia",
+        "abbreviation": "CZE",
+        "flag": "🇨🇿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "South Africa",
+        "abbreviation": "RSA",
+        "flag": "🇿🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta, Georgia"
+    },
+    {
+      "id": "760439",
+      "date": "2026-06-18",
+      "kickoff_utc": "2026-06-18T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Switzerland",
+        "abbreviation": "SUI",
+        "flag": "🇨🇭",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Bosnia and Herzegovina",
+        "abbreviation": "BIH",
+        "flag": "🇧🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760440",
+      "date": "2026-06-18",
+      "kickoff_utc": "2026-06-18T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Canada",
+        "abbreviation": "CAN",
+        "flag": "🇨🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Qatar",
+        "abbreviation": "QAT",
+        "flag": "🇶🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    },
+    {
+      "id": "760441",
+      "date": "2026-06-19",
+      "kickoff_utc": "2026-06-19T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Mexico",
+        "abbreviation": "MEX",
+        "flag": "🇲🇽",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Korea Republic",
+        "abbreviation": "KOR",
+        "flag": "🇰🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara"
+    },
+    {
+      "id": "760442",
+      "date": "2026-06-19",
+      "kickoff_utc": "2026-06-19T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "United States",
+        "abbreviation": "USA",
+        "flag": "🇺🇸",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Australia",
+        "abbreviation": "AUS",
+        "flag": "🇦🇺",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle, Washington"
+    },
+    {
+      "id": "760445",
+      "date": "2026-06-19",
+      "kickoff_utc": "2026-06-19T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Scotland",
+        "abbreviation": "SCO",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Morocco",
+        "abbreviation": "MAR",
+        "flag": "🇲🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760444",
+      "date": "2026-06-20",
+      "kickoff_utc": "2026-06-20T00:30Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Brazil",
+        "abbreviation": "BRA",
+        "flag": "🇧🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Haiti",
+        "abbreviation": "HAI",
+        "flag": "🇭🇹",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia, Pennsylvania"
+    },
+    {
+      "id": "760443",
+      "date": "2026-06-20",
+      "kickoff_utc": "2026-06-20T03:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Turkey",
+        "abbreviation": "TUR",
+        "flag": "🇹🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Paraguay",
+        "abbreviation": "PAR",
+        "flag": "🇵🇾",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760447",
+      "date": "2026-06-20",
+      "kickoff_utc": "2026-06-20T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Netherlands",
+        "abbreviation": "NED",
+        "flag": "🇳🇱",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Sweden",
+        "abbreviation": "SWE",
+        "flag": "🇸🇪",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    },
+    {
+      "id": "760448",
+      "date": "2026-06-20",
+      "kickoff_utc": "2026-06-20T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Germany",
+        "abbreviation": "GER",
+        "flag": "🇩🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Ivory Coast",
+        "abbreviation": "CIV",
+        "flag": "🇨🇮",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760446",
+      "date": "2026-06-21",
+      "kickoff_utc": "2026-06-21T00:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Ecuador",
+        "abbreviation": "ECU",
+        "flag": "🇪🇨",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Curaçao",
+        "abbreviation": "CUW",
+        "flag": "🇨🇼",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "GEHA Field at Arrowhead Stadium",
+      "city": "Kansas City, Missouri"
+    },
+    {
+      "id": "760449",
+      "date": "2026-06-21",
+      "kickoff_utc": "2026-06-21T04:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Tunisia",
+        "abbreviation": "TUN",
+        "flag": "🇹🇳",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Japan",
+        "abbreviation": "JPN",
+        "flag": "🇯🇵",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio BBVA",
+      "city": "Guadalupe"
+    },
+    {
+      "id": "760453",
+      "date": "2026-06-21",
+      "kickoff_utc": "2026-06-21T16:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Spain",
+        "abbreviation": "ESP",
+        "flag": "🇪🇸",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Saudi Arabia",
+        "abbreviation": "KSA",
+        "flag": "🇸🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta, Georgia"
+    },
+    {
+      "id": "760451",
+      "date": "2026-06-21",
+      "kickoff_utc": "2026-06-21T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Belgium",
+        "abbreviation": "BEL",
+        "flag": "🇧🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Iran",
+        "abbreviation": "IRN",
+        "flag": "🇮🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760450",
+      "date": "2026-06-21",
+      "kickoff_utc": "2026-06-21T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Uruguay",
+        "abbreviation": "URU",
+        "flag": "🇺🇾",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Cape Verde",
+        "abbreviation": "CPV",
+        "flag": "🇨🇻",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens, Florida"
+    },
+    {
+      "id": "760452",
+      "date": "2026-06-22",
+      "kickoff_utc": "2026-06-22T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "New Zealand",
+        "abbreviation": "NZL",
+        "flag": "🇳🇿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Egypt",
+        "abbreviation": "EGY",
+        "flag": "🇪🇬",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    },
+    {
+      "id": "760456",
+      "date": "2026-06-22",
+      "kickoff_utc": "2026-06-22T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Argentina",
+        "abbreviation": "ARG",
+        "flag": "🇦🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Austria",
+        "abbreviation": "AUT",
+        "flag": "🇦🇹",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington, Texas"
+    },
+    {
+      "id": "760457",
+      "date": "2026-06-22",
+      "kickoff_utc": "2026-06-22T21:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "France",
+        "abbreviation": "FRA",
+        "flag": "🇫🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Iraq",
+        "abbreviation": "IRQ",
+        "flag": "🇮🇶",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia, Pennsylvania"
+    },
+    {
+      "id": "760454",
+      "date": "2026-06-23",
+      "kickoff_utc": "2026-06-23T00:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Norway",
+        "abbreviation": "NOR",
+        "flag": "🇳🇴",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Senegal",
+        "abbreviation": "SEN",
+        "flag": "🇸🇳",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford, New Jersey"
+    },
+    {
+      "id": "760455",
+      "date": "2026-06-23",
+      "kickoff_utc": "2026-06-23T03:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Jordan",
+        "abbreviation": "JOR",
+        "flag": "🇯🇴",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Algeria",
+        "abbreviation": "ALG",
+        "flag": "🇩🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760461",
+      "date": "2026-06-23",
+      "kickoff_utc": "2026-06-23T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Portugal",
+        "abbreviation": "POR",
+        "flag": "🇵🇹",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Uzbekistan",
+        "abbreviation": "UZB",
+        "flag": "🇺🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    },
+    {
+      "id": "760458",
+      "date": "2026-06-23",
+      "kickoff_utc": "2026-06-23T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "England",
+        "abbreviation": "ENG",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Ghana",
+        "abbreviation": "GHA",
+        "flag": "🇬🇭",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760460",
+      "date": "2026-06-23",
+      "kickoff_utc": "2026-06-23T23:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Panama",
+        "abbreviation": "PAN",
+        "flag": "🇵🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Croatia",
+        "abbreviation": "CRO",
+        "flag": "🇭🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760459",
+      "date": "2026-06-24",
+      "kickoff_utc": "2026-06-24T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Colombia",
+        "abbreviation": "COL",
+        "flag": "🇨🇴",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "DR Congo",
+        "abbreviation": "COD",
+        "flag": "🇨🇩",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara"
+    },
+    {
+      "id": "760462",
+      "date": "2026-06-24",
+      "kickoff_utc": "2026-06-24T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Bosnia and Herzegovina",
+        "abbreviation": "BIH",
+        "flag": "🇧🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Qatar",
+        "abbreviation": "QAT",
+        "flag": "🇶🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle, Washington"
+    },
+    {
+      "id": "760463",
+      "date": "2026-06-24",
+      "kickoff_utc": "2026-06-24T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Switzerland",
+        "abbreviation": "SUI",
+        "flag": "🇨🇭",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Canada",
+        "abbreviation": "CAN",
+        "flag": "🇨🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    },
+    {
+      "id": "760464",
+      "date": "2026-06-24",
+      "kickoff_utc": "2026-06-24T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Morocco",
+        "abbreviation": "MAR",
+        "flag": "🇲🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Haiti",
+        "abbreviation": "HAI",
+        "flag": "🇭🇹",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta, Georgia"
+    },
+    {
+      "id": "760465",
+      "date": "2026-06-24",
+      "kickoff_utc": "2026-06-24T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Scotland",
+        "abbreviation": "SCO",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Brazil",
+        "abbreviation": "BRA",
+        "flag": "🇧🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens, Florida"
+    },
+    {
+      "id": "760467",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Czechia",
+        "abbreviation": "CZE",
+        "flag": "🇨🇿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Mexico",
+        "abbreviation": "MEX",
+        "flag": "🇲🇽",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Banorte",
+      "city": "Mexico City"
+    },
+    {
+      "id": "760466",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "South Africa",
+        "abbreviation": "RSA",
+        "flag": "🇿🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Korea Republic",
+        "abbreviation": "KOR",
+        "flag": "🇰🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio BBVA",
+      "city": "Guadalupe"
+    },
+    {
+      "id": "760473",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Curaçao",
+        "abbreviation": "CUW",
+        "flag": "🇨🇼",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Ivory Coast",
+        "abbreviation": "CIV",
+        "flag": "🇨🇮",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia, Pennsylvania"
+    },
+    {
+      "id": "760468",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T20:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Ecuador",
+        "abbreviation": "ECU",
+        "flag": "🇪🇨",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Germany",
+        "abbreviation": "GER",
+        "flag": "🇩🇪",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford, New Jersey"
+    },
+    {
+      "id": "760471",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T23:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Japan",
+        "abbreviation": "JPN",
+        "flag": "🇯🇵",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Sweden",
+        "abbreviation": "SWE",
+        "flag": "🇸🇪",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington, Texas"
+    },
+    {
+      "id": "760472",
+      "date": "2026-06-25",
+      "kickoff_utc": "2026-06-25T23:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Tunisia",
+        "abbreviation": "TUN",
+        "flag": "🇹🇳",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Netherlands",
+        "abbreviation": "NED",
+        "flag": "🇳🇱",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "GEHA Field at Arrowhead Stadium",
+      "city": "Kansas City, Missouri"
+    },
+    {
+      "id": "760469",
+      "date": "2026-06-26",
+      "kickoff_utc": "2026-06-26T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Paraguay",
+        "abbreviation": "PAR",
+        "flag": "🇵🇾",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Australia",
+        "abbreviation": "AUS",
+        "flag": "🇦🇺",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760470",
+      "date": "2026-06-26",
+      "kickoff_utc": "2026-06-26T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Turkey",
+        "abbreviation": "TUR",
+        "flag": "🇹🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "United States",
+        "abbreviation": "USA",
+        "flag": "🇺🇸",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760475",
+      "date": "2026-06-26",
+      "kickoff_utc": "2026-06-26T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Norway",
+        "abbreviation": "NOR",
+        "flag": "🇳🇴",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "France",
+        "abbreviation": "FRA",
+        "flag": "🇫🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760474",
+      "date": "2026-06-26",
+      "kickoff_utc": "2026-06-26T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Senegal",
+        "abbreviation": "SEN",
+        "flag": "🇸🇳",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Iraq",
+        "abbreviation": "IRQ",
+        "flag": "🇮🇶",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760478",
+      "date": "2026-06-27",
+      "kickoff_utc": "2026-06-27T00:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Cape Verde",
+        "abbreviation": "CPV",
+        "flag": "🇨🇻",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Saudi Arabia",
+        "abbreviation": "KSA",
+        "flag": "🇸🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    },
+    {
+      "id": "760479",
+      "date": "2026-06-27",
+      "kickoff_utc": "2026-06-27T00:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Uruguay",
+        "abbreviation": "URU",
+        "flag": "🇺🇾",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Spain",
+        "abbreviation": "ESP",
+        "flag": "🇪🇸",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara"
+    },
+    {
+      "id": "760476",
+      "date": "2026-06-27",
+      "kickoff_utc": "2026-06-27T03:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Egypt",
+        "abbreviation": "EGY",
+        "flag": "🇪🇬",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Iran",
+        "abbreviation": "IRN",
+        "flag": "🇮🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle, Washington"
+    },
+    {
+      "id": "760477",
+      "date": "2026-06-27",
+      "kickoff_utc": "2026-06-27T03:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "New Zealand",
+        "abbreviation": "NZL",
+        "flag": "🇳🇿",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Belgium",
+        "abbreviation": "BEL",
+        "flag": "🇧🇪",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    }
+  ],
+  "ticker": [
+    {
+      "id": "760415",
+      "date": "2026-06-11",
+      "kickoff_utc": "2026-06-11T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Mexico",
+        "abbreviation": "MEX",
+        "flag": "🇲🇽",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "South Africa",
+        "abbreviation": "RSA",
+        "flag": "🇿🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Banorte",
+      "city": "Mexico City"
+    },
+    {
+      "id": "760414",
+      "date": "2026-06-12",
+      "kickoff_utc": "2026-06-12T02:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Korea Republic",
+        "abbreviation": "KOR",
+        "flag": "🇰🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Czechia",
+        "abbreviation": "CZE",
+        "flag": "🇨🇿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara"
+    },
+    {
+      "id": "760416",
+      "date": "2026-06-12",
+      "kickoff_utc": "2026-06-12T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Canada",
+        "abbreviation": "CAN",
+        "flag": "🇨🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Bosnia and Herzegovina",
+        "abbreviation": "BIH",
+        "flag": "🇧🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BMO Field",
+      "city": "Toronto"
+    },
+    {
+      "id": "760417",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "United States",
+        "abbreviation": "USA",
+        "flag": "🇺🇸",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Paraguay",
+        "abbreviation": "PAR",
+        "flag": "🇵🇾",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood, California"
+    },
+    {
+      "id": "760420",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T19:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Qatar",
+        "abbreviation": "QAT",
+        "flag": "🇶🇦",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Switzerland",
+        "abbreviation": "SUI",
+        "flag": "🇨🇭",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara, California"
+    },
+    {
+      "id": "760419",
+      "date": "2026-06-13",
+      "kickoff_utc": "2026-06-13T22:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Brazil",
+        "abbreviation": "BRA",
+        "flag": "🇧🇷",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Morocco",
+        "abbreviation": "MAR",
+        "flag": "🇲🇦",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford, New Jersey"
+    },
+    {
+      "id": "760418",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T01:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Haiti",
+        "abbreviation": "HAI",
+        "flag": "🇭🇹",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Scotland",
+        "abbreviation": "SCO",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough, Massachusetts"
+    },
+    {
+      "id": "760421",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T04:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Australia",
+        "abbreviation": "AUS",
+        "flag": "🇦🇺",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Turkey",
+        "abbreviation": "TUR",
+        "flag": "🇹🇷",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "BC Place",
+      "city": "Vancouver"
+    },
+    {
+      "id": "760422",
+      "date": "2026-06-14",
+      "kickoff_utc": "2026-06-14T17:00Z",
+      "status": "SCHEDULED",
+      "status_detail": "Scheduled",
+      "minute": null,
+      "group": "",
+      "home": {
+        "name": "Germany",
+        "abbreviation": "GER",
+        "flag": "🇩🇪",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Curaçao",
+        "abbreviation": "CUW",
+        "flag": "🇨🇼",
+        "score": 0,
+        "winner": false
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston, Texas"
+    }
+  ],
+  "featured": {
+    "id": "760415",
+    "date": "2026-06-11",
+    "kickoff_utc": "2026-06-11T19:00Z",
+    "status": "SCHEDULED",
+    "status_detail": "Scheduled",
+    "minute": null,
+    "group": "",
+    "home": {
+      "name": "Mexico",
+      "abbreviation": "MEX",
+      "flag": "🇲🇽",
+      "score": 0,
+      "winner": false
+    },
+    "away": {
+      "name": "South Africa",
+      "abbreviation": "RSA",
+      "flag": "🇿🇦",
+      "score": 0,
+      "winner": false
+    },
+    "venue": "Estadio Banorte",
+    "city": "Mexico City"
+  }
+}

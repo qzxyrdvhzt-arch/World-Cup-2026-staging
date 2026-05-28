@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- favicon.svg — World Cup 2026 v4.1. Circular red badge with gold trim; loving-cup trophy on a gold soccer-ball pedestal. Flat fills (no gradients) for clarity at 16-32px rendering. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Outer red badge with gold trim -->
+  <circle cx="32" cy="32" r="30" fill="#b3122f"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#d4a72c" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="27" fill="#fbf6e8"/>
+  <!-- Trophy handles -->
+  <path d="M22 21 Q16 21 16 27 Q16 33 22 33 L22 31.5 Q18 31.5 18 27 Q18 22.5 22 22.5 Z" fill="#e8b938" stroke="#7a5c10" stroke-width="0.6"/>
+  <path d="M42 21 Q48 21 48 27 Q48 33 42 33 L42 31.5 Q46 31.5 46 27 Q46 22.5 42 22.5 Z" fill="#e8b938" stroke="#7a5c10" stroke-width="0.6"/>
+  <!-- Trophy bowl -->
+  <path d="M22 19 C21 28 22 33 26 36 L38 36 C42 33 43 28 42 19 Z" fill="#e8b938" stroke="#7a5c10" stroke-width="0.8"/>
+  <ellipse cx="32" cy="19" rx="10" ry="2" fill="#f0c84c" stroke="#7a5c10" stroke-width="0.8"/>
+  <!-- Trophy stem -->
+  <path d="M27 36 L37 36 L35 38 L29 38 Z" fill="#e8b938" stroke="#7a5c10" stroke-width="0.5"/>
+  <ellipse cx="32" cy="39" rx="4" ry="1.2" fill="#e8b938" stroke="#7a5c10" stroke-width="0.5"/>
+  <path d="M30 40 L34 40 L33 42 L31 42 Z" fill="#e8b938" stroke="#7a5c10" stroke-width="0.5"/>
+  <!-- Gold soccer ball base -->
+  <circle cx="32" cy="49" r="7" fill="#e8b938" stroke="#7a5c10" stroke-width="0.8"/>
+  <polygon points="32,46 34.85,48.07 33.76,51.43 30.24,51.43 29.15,48.07" fill="#5a4308"/>
+</svg>

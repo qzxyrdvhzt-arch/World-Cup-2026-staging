@@ -1,0 +1,58 @@
+{
+  "_comment_": "v6.5 roster JSON template. Copy this file, rename to v65_<team-slug>.json (e.g., v65_switzerland.json), and fill in the fields below. All fields except 'cross_check_urls' are required. Strip the underscore-prefixed _comment_ keys before running the script — they are documentation only. Pass the populated file to scripts/build_team_pages_v65.py.",
+
+  "team_slug": "<slug>",
+  "_team_slug_help_": "Must match a filename in /teams/. E.g., 'switzerland' for /teams/switzerland.html. Check that the file exists before running the script.",
+
+  "coach": "<Full Name>",
+  "_coach_help_": "Head coach's name as it should display on the page. Use the spelling from the federation's own source.",
+
+  "announcement_date": "2026-MM-DD",
+  "_announcement_date_help_": "ISO date when the federation officially named the final squad. Used in the panel footnote. Use the announcement date, not the FIFA submission date.",
+
+  "source_url": "https://www.example-federation.com/...",
+  "_source_url_help_": "Primary source for the roster (federation press release if available). One URL.",
+
+  "cross_check_urls": [
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+    "https://www.espn.com/soccer/story/_/id/.../2026-world-cup-squad-lists-players-announced-all-48-teams",
+    "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/..."
+  ],
+  "_cross_check_urls_help_": "Optional but strongly recommended. Outlets used to verify the roster. Helps the next maintainer (or future you) re-check data quickly.",
+
+  "players": [
+    {
+      "pos": "GK",
+      "name": "Goalkeeper One",
+      "age": 28,
+      "club": "Club Name",
+      "captain": false
+    },
+    {
+      "pos": "GK",
+      "name": "Goalkeeper Two",
+      "age": 31,
+      "club": "Club Name"
+    },
+    {
+      "pos": "GK",
+      "name": "Goalkeeper Three",
+      "age": 25,
+      "club": "Club Name"
+    },
+    {
+      "pos": "DF",
+      "name": "Defender (Captain)",
+      "age": 33,
+      "club": "Club Name",
+      "captain": true
+    },
+    {
+      "pos": "DF",
+      "name": "Defender Two",
+      "age": 27,
+      "club": "Club Name"
+    }
+  ],
+  "_players_help_": "23 to 26 player rows. Exactly one player must have 'captain': true. 'pos' is one of GK / DF / MF / FW. 'age' is an integer (age as of 2026-06-11, the tournament's first day, per FIFA's age cutoff). 'name' must include diacritics exactly as the federation publishes (e.g., 'Granit Xhaka', 'Manuel Akanji'). 'club' is the most recent competitive club. Omit or set 'captain' to false for non-captains. Conventional ordering is GKs first, then DFs, MFs, FWs — but the script does not enforce ordering, so use whatever the source publishes."
+}
